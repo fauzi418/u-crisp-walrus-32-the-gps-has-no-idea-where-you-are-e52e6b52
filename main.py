@@ -11,8 +11,8 @@ import os
 from pathlib import Path
 
 LINE = (
-    "You are now 47 minutes from home, up from 12; "
-    "please enjoy this complimentary tour of everywhere else."
+    "In 800 metres, turn left. You are now 47 minutes from home, up "
+    "from 12 — enjoy your complimentary tour of everywhere else."
 )
 
 
